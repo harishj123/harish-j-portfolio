@@ -1,0 +1,274 @@
+{
+  "settings": {
+    "name": "HARISH J",
+    "title": "B.E. Electronics and Communication Engineering Student",
+    "location": "India",
+    "summary": "A driven student with expertise in AI/ML, web development, and embedded systems, seeking to apply technical skills to innovative projects.",
+    "profileImage": "https://i.postimg.cc/T18cHkGY/profile-photo.jpg"
+  },
+  "sections": {
+    "hero": {
+      "enabled": true,
+      "ctaButtons": [
+        {
+          "text": "Get In Touch",
+          "url": "mailto:harishj.ece2023@citchennai.net"
+        },
+        {
+          "text": "View Resume",
+          "url": "https://drive.google.com/file/d/1AnDZIBiw2iKTrn0fanzl94ZiEO_0U7Km/view?usp=sharing"
+        }
+      ]
+    },
+    "about": {
+      "enabled": true,
+      "skills": {
+        "enabled": true,
+        "title": "Technical Skills",
+        "items": [
+          "Python",
+          "Java",
+          "C",
+          "JavaScript",
+          "HTML/CSS",
+          "SystemVerilog",
+          "UVM",
+          "MicroPython",
+          "LangChain",
+          "RAG",
+          "OpenAI API",
+          "Claude API",
+          "Pinecone",
+          "scikit-learn",
+          "Embeddings",
+          "FastAPI",
+          "GitHub Actions",
+          "Flask",
+          "Celery",
+          "Redis",
+          "Next.js",
+          "React",
+          "Git",
+          "VS Code",
+          "Ubuntu",
+          "Figma",
+          "Raspberry Pi Pico",
+          "Arduino",
+          "Cadence Virtuoso",
+          "Synopsys",
+          "EDA Playground",
+          "DSA",
+          "OOP",
+          "Computer Networks",
+          "Digital Electronics",
+          "Operating Systems"
+        ]
+      }
+    },
+    "experience": {
+      "enabled": true,
+      "title": "Work Experience",
+      "items": [
+        {
+          "company": "GAAGS Technologies Pvt. Ltd, Chennai",
+          "position": "Project Intern - Automated Welding Technology",
+          "period": "Nov 2024 – Dec 2024",
+          "description": "Designed a rotating table mechanism for an automated welding machine using Raspberry Pi Pico and MicroPython, controlling a NEMA23 stepper motor via DM542 driver with potentiometer-based speed control. Validated the system through iterative testing of motor speed, rotation accuracy, and timing synchronization - improving weld consistency and reducing manual intervention in the welding cycle."
+        },
+        {
+          "company": "Forage",
+          "position": "Software Engineering Job Simulation Intern",
+          "period": "Jan 2025 - Feb 2025",
+          "description": "Completed hands-on virtual internship focused on real-world software engineering workflows, including modifying existing .NET backend systems and React/Redux frontend applications. Gained practical experience in client request implementation, writing testable code, code coverage practices, and creating professional pull requests using industry-standard development processes."
+        }
+      ]
+    },
+    "projects": {
+      "enabled": true,
+      "title": "Featured Projects",
+      "items": [
+        {
+          "title": "AI Customer Support Agent",
+          "description": "Built a production-ready RAG chatbot that ingests company PDFs and FAQs into a Pinecone vector database and answers queries with high accuracy using semantic search and embeddings. Deployed a Next.js frontend with an admin panel for zero-config document uploads, enabling live knowledge base updates without code changes.",
+          "tags": [
+            "Python",
+            "LangChain",
+            "OpenAI API",
+            "Pinecone",
+            "Next.js"
+          ],
+          "previewUrl": "https://github.com/harishj123/frontend",
+          "repoUrl": "https://github.com/harishj123/backend"
+        },
+        {
+          "title": "AdShield - Scam Detection Platform",
+          "description": "Built an ML-powered web platform to detect and classify online advertisement scams using ad scraping, NLP-based text preprocessing, and scikit-learn classification with a real-time user interface. Achieved multi-class scam categorization by training and comparing multiple ML models, selecting the best-performing classifier based on accuracy and F1 score metrics.",
+          "tags": [
+            "Python",
+            "scikit-learn",
+            "ML",
+            "HTML/CSS/JS"
+          ],
+          "previewUrl": "https://github.com/harishj123/Ad-sheild_project-frontend",
+          "repoUrl": "https://github.com/harishj123/Ad-Shield-Project-backend"
+        },
+        {
+          "title": "Smart Task Scheduler - Async File Processor",
+          "description": "Developed a scalable web app using Celery and Redis to process uploaded files asynchronously in background queues - ensuring smooth performance under multiple simultaneous uploads. Implemented real-time task status tracking and background job monitoring with Celery workers, improving reliability, user experience, and scalable asynchronous processing workflows.",
+          "tags": [
+            "Python",
+            "Flask",
+            "Celery",
+            "Redis",
+            "HTML/CSS"
+          ],
+          "previewUrl": "https://github.com/harishj123/Smart-Task-Scheduler-for-Asynchronous-File-Processing-Python-Flask-Celery-Redis-HTML-CSS",
+          "repoUrl": "https://github.com/harishj123/Smart-Task-Scheduler-for-Asynchronous-File-Processing-Python-Flask-Celery-Redis-HTML-CSS"
+        },
+        {
+          "title": "Smart Expense Tracker",
+          "description": "Developed an AI-powered Expense Tracker web application using Python, Flask, SQLite, HTML/CSS, and JavaScript to manage daily expenses with real-time CRUD operations and responsive dashboard UI. Integrated data visualization and intelligent spending insights using Chart.js and Gemini API, enabling category-wise analytics, expense trends, and personalized money-saving recommendations.",
+          "tags": [
+            "Python",
+            "Flask",
+            "SQLite",
+            "JavaScript",
+            "Chart.js",
+            "Gemini API"
+          ],
+          "previewUrl": "https://github.com/harishj123/Expense-Tracker",
+          "repoUrl": "https://github.com/harishj123/Expense-Tracker"
+        },
+        {
+          "title": "Smart Expense Tracker (AI Chatbot for Verilog RTL)",
+          "description": "Developed an AI chatbot using OpenAI and Claude API that automatically generates synthesis-ready Verilog RTL and SystemVerilog/UVM verification code from natural language requirements, reducing manual coding effort and accelerating design iteration. Integrated LLM-based code generation pipeline in Python to produce UVM testbench components including driver, monitor, scoreboard, and sequences, demonstrating cross-functional initiative by bridging AI automation with industry-standard VLSI design workflows.",
+          "tags": [
+            "Python",
+            "Flask",
+            "SQLite",
+            "JavaScript",
+            "Chart.js",
+            "Gemini API"
+          ],
+          "previewUrl": "https://github.com/harishj123/VLSI_CHATBOT",
+          "repoUrl": "https://github.com/harishj123/VLSI_CHATBOT"
+        }
+      ]
+    },
+    "education": {
+      "enabled": true,
+      "title": "Education",
+      "items": [
+        {
+          "institution": "Chennai Institute of Technology",
+          "degree": "B.E. Electronics and Communication Engineering",
+          "period": "2023 - 2027"
+        }
+      ]
+    },
+    "achievements": {
+      "enabled": true,
+      "title": "Achievements & Certifications",
+      "items": [
+        {
+          "title": "Finalist - TN Police Hackathon 2024",
+          "description": "Shortlisted - Hack4Change@Charcha 2024 & Nexathon 2024"
+        },
+        {
+          "title": "TCS Codevita 2025 Finalist",
+          "description": ""
+        },
+        {
+          "title": "Big Code 2026 shortlisted",
+          "description": "(Conducted by Google)"
+        },
+        {
+          "title": "LeetCode",
+          "description": "473 solved, Rating 1481"
+        },
+        {
+          "title": "CodeChef",
+          "description": "452 solved, Rating 1281"
+        },
+        {
+          "title": "Skillrack",
+          "description": "1079 solved"
+        },
+        {
+          "title": "NPTEL: Industry 4.0 & IIoT",
+          "description": "IIT Kharagpur (79%, Elite + Silver)"
+        },
+        {
+          "title": "NPTEL: Operating Systems",
+          "description": "IIT Madras (54%)"
+        },
+        {
+          "title": "AI & Software Certifications",
+          "description": "Artificial Intelligence, Python, Java (Coursera), Responsive Web Design & Data Visualization (FreeCodeCamp)."
+        },
+        {
+          "title": "Hardware & Embedded Certifications",
+          "description": "IoT Embedded Systems, Fundamentals of Semiconductors (Coursera), Embedded System Developer Virtual Internship (Eduskills), AWS IoT Cloud Engineer Virtual Internship (Eduskills)."
+        },
+        {
+          "title": "Cybersecurity & Networking Certifications",
+          "description": "Introduction to Cybersecurity, Cybersecurity Essentials (Cisco Networking Academy)."
+        },
+        {
+          "title": "Academic / NPTEL Certifications",
+          "description": "Industry 4.0 & IIoT — IIT Kharagpur (79%, Elite + Silver), Operating Systems Fundamentals — IIT Madras (54%), Skillrack Kickstart - Java."
+        }
+      ]
+    },
+    "contact": {
+      "enabled": true,
+      "title": "Contact",
+      "email": "harishj.ece2023@citchennai.net",
+      "phone": "+91-9943659059",
+      "location": "India"
+    },
+    "social": {
+      "enabled": true,
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/in/harishj17",
+          "icon": "linkedin"
+        }
+      ]
+    }
+  },
+  "navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "About",
+        "url": "#about"
+      },
+      {
+        "name": "Projects",
+        "url": "#projects"
+      },
+      {
+        "name": "Experience",
+        "url": "#experience"
+      },
+      {
+        "name": "Education",
+        "url": "#education"
+      },
+      {
+        "name": "Contact",
+        "url": "#contact"
+      }
+    ]
+  },
+  "footer": {
+    "enabled": true,
+    "copyright": "© 2025 HARISH J. All rights reserved."
+  }
+}
